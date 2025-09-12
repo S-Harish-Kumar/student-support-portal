@@ -1,6 +1,7 @@
 import React from 'react';
 import { LogOut, User, TicketIcon, GraduationCap } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import logo from '../../public/dowload.jpg';
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -18,7 +19,7 @@ const Layout: React.FC<LayoutProps> = ({ children, title }) => {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center space-x-3">
               <img 
-                src="/download.png" 
+                src={logo} 
                 alt="Kalasalingam Academy Logo" 
                 className="w-10 h-10 object-contain"
               />
@@ -65,7 +66,7 @@ const Layout: React.FC<LayoutProps> = ({ children, title }) => {
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="flex items-center space-x-3">
               <img 
-                src="/download copy copy.png" 
+                src={logo} 
                 alt="Kalasalingam Academy Logo" 
                 className="w-16 h-16 object-contain"
               />
