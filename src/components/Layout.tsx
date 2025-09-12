@@ -2,6 +2,7 @@ import React from 'react';
 import { LogOut, User, TicketIcon, GraduationCap } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import logo from '../../public/dowload.jpg';
+import acPdf from '../../public/Ac.pdf';
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -108,7 +109,7 @@ const Layout: React.FC<LayoutProps> = ({ children, title }) => {
           </a>
         </li>
         <li>
-          <a href={`${process.env.PUBLIC_URL}/Ac.pdf`} download className="hover:text-blue-600 transition-colors">
+          <a href={acPdf} download className="hover:text-blue-600 transition-colors">
   Academic Calendar
 </a>
         </li>
