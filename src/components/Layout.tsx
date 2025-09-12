@@ -108,9 +108,9 @@ const Layout: React.FC<LayoutProps> = ({ children, title }) => {
           </a>
         </li>
         <li>
-          <a href="/Ac.pdf" download className="hover:text-blue-600 transition-colors">
-            Academic Calendar
-          </a>
+          <a href={`${process.env.PUBLIC_URL}/Ac.pdf`} download className="hover:text-blue-600 transition-colors">
+  Academic Calendar
+</a>
         </li>
         <li>
           <a href="https://lms.kalasalingam.ac.in/" className="hover:text-blue-600 transition-colors">
