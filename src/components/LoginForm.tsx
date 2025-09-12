@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { User, Lock, AlertCircle } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
-import logo from './assets/download.png';
+import logo from '../../public/dowload.jpg';
 const LoginForm: React.FC = () => {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
