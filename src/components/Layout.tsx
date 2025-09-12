@@ -3,7 +3,8 @@ import { LogOut, User, TicketIcon, GraduationCap } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import logo from '../../public/dowload.jpg';
 import acPdf from '../../public/Ac.pdf';
-
+import sis_manual from '../../public/sis_manual.pdf';
+import lms_manual from '../../public/lms_manual.pdf';
 interface LayoutProps {
   children: React.ReactNode;
   title: string;
@@ -111,6 +112,16 @@ const Layout: React.FC<LayoutProps> = ({ children, title }) => {
         <li>
           <a href={acPdf} download className="hover:text-blue-600 transition-colors">
   Academic Calendar
+</a>
+        </li>
+        <li>
+          <a href={sis_manual} download className="hover:text-blue-600 transition-colors">
+  SIS Portal Guide
+</a>
+        </li>
+        <li>
+          <a href={lms_manual} download className="hover:text-blue-600 transition-colors">
+  LMS portal Guide
 </a>
         </li>
         <li>
