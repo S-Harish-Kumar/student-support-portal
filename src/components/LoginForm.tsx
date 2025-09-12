@@ -40,7 +40,7 @@ const LoginForm: React.FC = () => {
           <div className="text-center mb-8">
             <div className="w-24 h-24 mx-auto mb-6 flex items-center justify-center">
               <img 
-                src="/download.png" 
+                src={`${process.env.PUBLIC_URL}/download.png`}  
                 alt="Kalasalingam Academy Logo" 
                 className="w-full h-full object-contain"
               />
