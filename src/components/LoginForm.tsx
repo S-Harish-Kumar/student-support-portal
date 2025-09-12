@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { User, Lock, AlertCircle } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
-
+import logo from './assets/download.png';
 const LoginForm: React.FC = () => {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -40,7 +40,7 @@ const LoginForm: React.FC = () => {
           <div className="text-center mb-8">
             <div className="w-24 h-24 mx-auto mb-6 flex items-center justify-center">
               <img 
-                src={`${process.env.PUBLIC_URL}/download.png`}  
+                src={logo}  
                 alt="Kalasalingam Academy Logo" 
                 className="w-full h-full object-contain"
               />
