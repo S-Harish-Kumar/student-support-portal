@@ -50,7 +50,7 @@ const LoginForm: React.FC = () => {
               Kalasalingam Academy of Research and Education(Deemed to be University)
             </h2>
             <p className="text-gray-600">
-              Centre for Online and Distance Education
+              Centre for Distance and Online Education
             </p>
           </div>
 

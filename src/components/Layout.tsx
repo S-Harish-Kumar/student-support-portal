@@ -118,8 +118,8 @@ const Layout: React.FC<LayoutProps> = ({ children, title }) => {
                 <h4 className="font-semibold text-gray-900 mb-2">University Contact</h4>
                 <p>Krishnankoil, Virudhunagar District</p>
                 <p>Tamil Nadu - 626126, India</p>
-                <p>Phone: +91-4563-289000</p>
-                <p>Email: info@klu.ac.in</p>
+                <p>Phone: +91-4563-289055</p>
+                <p>Email: studentsupport@klu.ac.in</p>
               </div>
 
               <div className="w-full">
