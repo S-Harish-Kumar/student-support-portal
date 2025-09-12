@@ -29,7 +29,7 @@ const LoginForm: React.FC = () => {
   return (
     <div className="min-h-screen relative flex items-center justify-center p-4">
       {/* Background Image */}
-      <div className="absolute inset-0 bg-[url('../../public/loginBg.jpg')] bg-cover bg-center" />
+      <div className="absolute inset-0 bg-[url('/loginBg.jpg')] bg-cover bg-center" />
       {/* Dark Overlay */}
       <div className="absolute inset-0 bg-black/40" />
 
